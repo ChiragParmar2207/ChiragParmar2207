@@ -25,6 +25,6 @@
 <h3> OSs & Platforms :-</h3>
 <p><a href="https://www.microsoft.com/en-in/windows/" title="Windows"><img loading="lazy" height="30" height="30" src="https://cdn.simpleicons.org/Windows11/0078d4"></a>&nbsp; <a href="https://ubuntu.com/" title="Ubuntu"><img loading="lazy" height="30" height="30" src="https://cdn.simpleicons.org/Ubuntu/e95420"></a>&nbsp; <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" height="30" height="30"/></a></p>
 <h3>⚙️ GitHub Analytics</h3>
-<p><img height="150px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ChigsParmar007&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-<img height="150px" align="right" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ChigsParmar007&layout=compact&langs_count=8&theme=algolia"/>
+<p><img height="150px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ChiragParmar2207&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="150px" align="right" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ChiragParmar2207&layout=compact&langs_count=8&theme=algolia"/>
 </p>
